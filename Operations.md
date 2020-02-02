@@ -1,5 +1,3 @@
-# Operations
-
 ## Trim
 
 ### Example: remove leading and trailing whitespace
